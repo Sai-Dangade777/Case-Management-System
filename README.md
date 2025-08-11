@@ -45,5 +45,4 @@ Detailed testing instructions are available in the Documentation folder.
 - Sample Notification Templates
 - Validation Methods
 =======
-# Case-Management-System
->>>>>>> c7b8b74f59b5afbd188bf593e720a684f29bbb28
+
